@@ -30,7 +30,7 @@ Sony Walkman **NW-A105** (720×1280, Android 9). It has its own portrait and lan
 - On the right, top to bottom: repeat and shuffle on the left and Lyrics on the right, then a larger centered title and artist, then ⋮ and heart. Below them come the waveform with the times and pause, and the audio info at the bottom.
 
 **Library**
-- Each category is a big card with its icon and name. In List view two cards fill the screen from top to bottom; in landscape Poweramp shows two columns, so the two cards sit side by side at full height.
+- Each category is a big square-cornered card with its name and a black and white line icon in the corner (a disc for Albums, notes for Genres). The same icon shows in the category page header. In List view two cards fill the screen from top to bottom; in landscape Poweramp shows two columns, so the two cards sit side by side at full height.
 
 **Album and category pages**
 - The background takes a dark colour from that page's cover, so every album gets its own colour.
@@ -42,7 +42,7 @@ Sony Walkman **NW-A105** (720×1280, Android 9). It has its own portrait and lan
 
 **Everywhere**
 - Square album art in lists, grids and the mini-player.
-- Rectangular mini-player and a rounded floating navbar.
+- Square-cornered mini-player and navbar.
 - No floating shuffle / play / ⋮ buttons pop up at the bottom when a list header scrolls away.
 - No visible scrollbar or A-Z letters on the right of lists. Dragging along the right edge still jumps through the list.
 

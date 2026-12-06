@@ -30,7 +30,7 @@
 		<item name="com.maxmpz.audioplayer:colorBgTransparentNavbar">#e61a1a1a</item>
 		<item name="com.maxmpz.audioplayer:colorNavbarIcons">@color/noir_navbar_icons</item>
 		<item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">#8a8a8a</item>
-		<item name="com.maxmpz.audioplayer:corners_navbar">6dp</item>
+		<item name="com.maxmpz.audioplayer:corners_navbar">0dp</item>
 		<item name="com.maxmpz.audioplayer:navbar_marginLR">8dp</item>
 		<item name="com.maxmpz.audioplayer:navbar_marginB">8dp</item>
 		<item name="com.maxmpz.audioplayer:navbar_marginT">6dp</item>
@@ -204,6 +204,9 @@
 		<item name="com.maxmpz.audioplayer:aaEffectList">@style/Noir_MilkViewEffect_List</item>
 
 		<!-- Library: every category is a big card; two cards fill the screen (height: Noir_ListSubstyle textItemSize) -->
+		<!-- Library category icons: black and white line icons on square tiles -->
+		<item name="com.maxmpz.audioplayer:albums">@drawable/noir_cat_albums</item>
+		<item name="com.maxmpz.audioplayer:genres">@drawable/noir_cat_genres</item>
 		<item name="com.maxmpz.audioplayer:ItemTextAAImage">@style/Noir_ItemTextAAImage</item>
 		<item name="com.maxmpz.audioplayer:ItemTextAAImage_scene_grid">@style/Noir_ItemTextAAImage</item>
 		<item name="com.maxmpz.audioplayer:ItemTextTitle">@style/Noir_ItemTextTitle</item>
@@ -230,8 +233,8 @@
 		<item name="android:layout_marginBottom">6dp</item>
 		<item name="android:background">@drawable/noir_lib_card</item>
 		<item name="android:gravity">top|left</item>
-		<item name="android:paddingLeft">20dp</item>
-		<item name="android:paddingTop">20dp</item>
+		<item name="android:paddingLeft">0dp</item>
+		<item name="android:paddingTop">0dp</item>
 		<item name="android:visibility">visible</item>
 	</style>
 	<style name="Noir_ItemTextTitle" parent="com.maxmpz.audioplayer:ItemTextTitle">

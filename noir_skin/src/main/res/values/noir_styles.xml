@@ -196,6 +196,54 @@
 
 		<!-- Taller mini player so the title has room above it -->
 		<item name="com.maxmpz.audioplayer:NavbarList">@style/Noir_NavbarList</item>
+
+		<!-- Album / category pages: solid background colour taken from that page's cover, like the player -->
+		<item name="com.maxmpz.audioplayer:aaEffectList">@style/Noir_MilkViewEffect_List</item>
+
+		<!-- Library: every category is a big card; two cards fill the screen (height: Noir_ListSubstyle textItemSize) -->
+		<item name="com.maxmpz.audioplayer:ItemTextAAImage">@style/Noir_ItemTextAAImage</item>
+		<item name="com.maxmpz.audioplayer:ItemTextAAImage_scene_grid">@style/Noir_ItemTextAAImage</item>
+		<item name="com.maxmpz.audioplayer:ItemTextTitle">@style/Noir_ItemTextTitle</item>
+		<item name="com.maxmpz.audioplayer:ItemTextTitle_scene_grid">@style/Noir_ItemTextTitle_scene_grid</item>
+	</style>
+
+	<style name="Noir_MilkViewEffect_List">
+		<item name="com.maxmpz.audioplayer:aaSolidColorTarget">darkMuted</item>
+		<item name="com.maxmpz.audioplayer:aaBlurIntensity">1</item>
+		<item name="com.maxmpz.audioplayer:aaBlurSaturation">1</item>
+		<item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
+		<item name="com.maxmpz.audioplayer:aaBlurDarken">1</item>
+	</style>
+
+	<!-- Library card: the category icon view is the card itself, the icon sits in its top left corner -->
+	<style name="Noir_ItemTextAAImage" parent="com.maxmpz.audioplayer:ItemTextAAImage">
+		<item name="android:layout_width">match_parent</item>
+		<item name="android:layout_height">match_parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_consumeSpace">@null</item>
+		<item name="android:layout_marginLeft">12dp</item>
+		<item name="android:layout_marginRight">12dp</item>
+		<item name="android:layout_marginTop">6dp</item>
+		<item name="android:layout_marginBottom">6dp</item>
+		<item name="android:background">@drawable/noir_lib_card</item>
+		<item name="android:gravity">top|left</item>
+		<item name="android:paddingLeft">20dp</item>
+		<item name="android:paddingTop">20dp</item>
+		<item name="android:visibility">visible</item>
+	</style>
+	<style name="Noir_ItemTextTitle" parent="com.maxmpz.audioplayer:ItemTextTitle">
+		<item name="android:layout_gravity">bottom</item>
+		<item name="android:layout_marginLeft">22dp</item>
+		<item name="android:layout_marginBottom">22dp</item>
+		<item name="android:textSize">30sp</item>
+		<item name="android:textStyle">bold</item>
+	</style>
+	<style name="Noir_ItemTextTitle_scene_grid" parent="com.maxmpz.audioplayer:ItemTextTitle_scene_grid">
+		<item name="android:layout_gravity">bottom</item>
+		<item name="android:layout_marginLeft">22dp</item>
+		<item name="android:layout_marginBottom">22dp</item>
+		<item name="android:textSize">30sp</item>
+		<item name="android:textStyle">bold</item>
 	</style>
 
 	<style name="Noir_TopEditableDynamicButtonLayout" parent="com.maxmpz.audioplayer:TopEditableDynamicButtonLayout">
@@ -232,7 +280,9 @@
 		<item name="android:fontFamily">sans-serif-medium</item>
 	</style>
 	<style name="Noir_TopTrackElapsed" parent="com.maxmpz.audioplayer:TopTrackElapsed">
-		<item name="android:background">@drawable/noir_pill_time</item>
+		<item name="android:background">@null</item>
+		<item name="android:shadowColor">#99000000</item>
+		<item name="android:shadowRadius">6</item>
 		<item name="android:textColor">#fff</item>
 		<item name="android:layout_height">30dp</item>
 		<item name="android:paddingLeft">12dp</item>
@@ -243,7 +293,9 @@
 		<item name="android:layout_marginRight">8dp</item>
 	</style>
 	<style name="Noir_TopTrackDuration" parent="com.maxmpz.audioplayer:TopTrackDuration">
-		<item name="android:background">@drawable/noir_pill_time</item>
+		<item name="android:background">@null</item>
+		<item name="android:shadowColor">#99000000</item>
+		<item name="android:shadowRadius">6</item>
 		<item name="android:textColor">#fff</item>
 		<item name="android:layout_height">30dp</item>
 		<item name="android:paddingLeft">12dp</item>
@@ -254,8 +306,8 @@
 		<item name="android:layout_marginLeft">8dp</item>
 	</style>
 	<style name="Noir_TopPause" parent="com.maxmpz.audioplayer:TopPause">
-		<item name="android:background">@drawable/noir_pill_white</item>
-		<item name="com.maxmpz.audioplayer:drawableTint">#000</item>
+		<item name="android:background">@drawable/noir_ripple_round</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">#fff</item>
 	</style>
 	<style name="Noir_TopPause_scene_playing" parent="com.maxmpz.audioplayer:TopPause_scene_playing">
 		<item name="android:layout_width">56dp</item>
@@ -317,6 +369,9 @@
 		<item name="com.maxmpz.audioplayer:aaMarginRight">0dp</item>
 		<item name="com.maxmpz.audioplayer:aaPaddingLeft">0dp</item>
 		<item name="com.maxmpz.audioplayer:aaPaddingRight">0dp</item>
+		<!-- Library cards: two of them fill the space between the Library header and the mini player -->
+		<item name="com.maxmpz.audioplayer:textItemSize">174dp</item>
+		<item name="com.maxmpz.audioplayer:compactTextItemSize">174dp</item>
 	</style>
 	<style name="Noir_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
 		<item name="com.maxmpz.audioplayer:aaPaddingBottom">40dp</item><!-- Sync with Noir_ListSubstyle -->

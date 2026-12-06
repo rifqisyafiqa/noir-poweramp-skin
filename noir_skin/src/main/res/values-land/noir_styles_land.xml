@@ -15,6 +15,9 @@
 		<item name="com.maxmpz.audioplayer:aaPaddingRight">290dp</item>
 		<!-- Shorter lyrics header so auto-scroll to the current line does not push it off screen -->
 		<item name="com.maxmpz.audioplayer:lyricsHeaderSize">60dp</item>
+		<!-- Library cards: Poweramp shows two columns in landscape, so each card takes the full height above the mini player -->
+		<item name="com.maxmpz.audioplayer:textItemSize">132dp</item>
+		<item name="com.maxmpz.audioplayer:compactTextItemSize">132dp</item>
 	</style>
 	<style name="Noir_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
 	</style>

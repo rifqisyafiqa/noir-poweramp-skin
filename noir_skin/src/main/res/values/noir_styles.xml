@@ -135,6 +135,8 @@
 		<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_lyrics">@style/Noir_ItemTrackLine2_scene_lyrics</item>
 		<!-- No ⋮ menu button in the lyrics page header -->
 		<item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_lyrics">@style/Noir_ItemTrackMenu_scene_lyrics</item>
+		<!-- Navbar: search tab icon hidden (Poweramp keeps the slot itself) -->
+		<item name="com.maxmpz.audioplayer:nav_search">@drawable/noir_empty</item>
 
 		<!-- No visualization / sleep timer buttons under the cover -->
 		<item name="com.maxmpz.audioplayer:TopEditableButtonLayout">@style/Noir_HiddenSubAAButton</item>

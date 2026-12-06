@@ -31,7 +31,7 @@
 		<item name="android:layout_width">match_parent</item>
 		<item name="android:layout_marginLeft">268dp</item>
 		<item name="android:layout_marginRight">1dp</item>
-		<item name="android:layout_marginTop">84dp</item>
+		<item name="android:layout_marginTop">60dp</item>
 		<item name="android:layout_marginBottom">0dp</item>
 		<item name="android:gravity">center_horizontal</item>
 		<item name="com.maxmpz.audioplayer:scale">1.15</item>
@@ -46,7 +46,7 @@
 		<item name="android:layout_width">match_parent</item>
 		<item name="android:layout_marginLeft">268dp</item>
 		<item name="android:layout_marginRight">0dp</item>
-		<item name="android:layout_marginTop">116dp</item>
+		<item name="android:layout_marginTop">92dp</item>
 		<item name="android:layout_marginBottom">0dp</item>
 		<item name="android:gravity">center_horizontal</item>
 		<item name="com.maxmpz.audioplayer:scale">0.8</item>
@@ -62,7 +62,7 @@
 		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
 		<item name="android:layout_marginLeft">0dp</item>
 		<item name="android:layout_marginRight">61dp</item>
-		<item name="android:layout_marginTop">146dp</item>
+		<item name="android:layout_marginTop">122dp</item>
 		<item name="android:layout_marginBottom">0dp</item>
 	</style>
 
@@ -73,7 +73,7 @@
 		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
 		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
 		<item name="android:layout_marginRight">107dp</item>
-		<item name="android:layout_marginTop">148dp</item>
+		<item name="android:layout_marginTop">124dp</item>
 		<item name="android:layout_marginBottom">0dp</item>
 		<item name="android:background">@drawable/noir_ripple_round</item>
 		<item name="com.maxmpz.audioplayer:drawableTint">#fff</item>
@@ -107,7 +107,7 @@
 	<style name="Noir_TopSubAAButtons" parent="com.maxmpz.audioplayer:TopSubAAButtons">
 		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
 		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
-		<item name="android:layout_marginTop">148dp</item>
+		<item name="android:layout_marginTop">124dp</item>
 		<item name="android:layout_marginBottom">0dp</item>
 		<item name="android:layout_marginRight">147dp</item>
 		<item name="com.maxmpz.audioplayer:slotWidth">44dp</item>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Soft translucent pill behind elapsed / duration -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#33ffffff">
+	<item>
+		<shape android:shape="rectangle">
+			<corners android:radius="100dp"/>
+			<solid android:color="#59000000"/>
+		</shape>
+	</item>
+</ripple>

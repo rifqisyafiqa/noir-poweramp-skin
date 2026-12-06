@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--suppress ALL -->
+<!-- Landscape (NW-A105, 640x360dp): cover on the left; on the right, top to bottom:
+     Lyrics, title row (title/artist + repeat, shuffle, menu, heart), waveform, audio info.
+     Track item views live inside the cover item, so they use negative right margins to reach the right panel.
+     Item right edge ~ 301dp, screen right inset ~ 631dp. -->
+<resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+	tools:ignore="ResourceCycle, NewApi">
+
+	<style name="Noir_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
+		<item name="com.maxmpz.audioplayer:listSubstyle">@style/Noir_ListSubstyle</item>
+	</style>
+	<style name="Noir_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle2">
+		<!-- Widen the cover item over the right panel so heart / menu / Lyrics there stay tappable -->
+		<item name="com.maxmpz.audioplayer:aaPaddingRight">290dp</item>
+		<!-- Shorter lyrics header so auto-scroll to the current line does not push it off screen -->
+		<item name="com.maxmpz.audioplayer:lyricsHeaderSize">60dp</item>
+	</style>
+	<style name="Noir_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
+	</style>
+	<style name="Noir_ItemTrackAAImage_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">
+		<item name="android:layout_marginRight">298dp</item><!-- Keep the cover square inside the widened item -->
+	</style>
+
+	<!-- Title row -->
+	<style name="Noir_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">
+		<item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+		<item name="android:layout_width">match_parent</item>
+		<item name="android:layout_marginLeft">268dp</item>
+		<item name="android:layout_marginRight">1dp</item>
+		<item name="android:layout_marginTop">84dp</item>
+		<item name="android:layout_marginBottom">0dp</item>
+		<item name="android:gravity">center_horizontal</item>
+		<item name="com.maxmpz.audioplayer:scale">1.15</item>
+		<item name="com.maxmpz.audioplayer:layout_compensateScale">1.15</item>
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+	</style>
+	<style name="Noir_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">
+		<item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+		<item name="android:layout_width">match_parent</item>
+		<item name="android:layout_marginLeft">268dp</item>
+		<item name="android:layout_marginRight">0dp</item>
+		<item name="android:layout_marginTop">116dp</item>
+		<item name="android:layout_marginBottom">0dp</item>
+		<item name="android:gravity">center_horizontal</item>
+		<item name="com.maxmpz.audioplayer:scale">0.8</item>
+		<item name="com.maxmpz.audioplayer:layout_compensateScale">0.8</item>
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+	</style>
+
+	<!-- Heart at the right end of the title row -->
+	<style name="Noir_ItemLikeUnlikeLayout_scene_aa" parent="com.maxmpz.audioplayer:ItemLikeUnlikeLayout_scene_aa">
+		<item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+		<item name="android:layout_marginLeft">0dp</item>
+		<item name="android:layout_marginRight">61dp</item>
+		<item name="android:layout_marginTop">146dp</item>
+		<item name="android:layout_marginBottom">0dp</item>
+	</style>
+
+	<!-- Menu left of the heart -->
+	<style name="Noir_ItemTrackMenu_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">
+		<item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+		<item name="android:layout_marginRight">107dp</item>
+		<item name="android:layout_marginTop">148dp</item>
+		<item name="android:layout_marginBottom">0dp</item>
+		<item name="android:background">@drawable/noir_ripple_round</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">#fff</item>
+		<item name="com.maxmpz.audioplayer:scale">1</item>
+		<item name="com.maxmpz.audioplayer:layout_compensateScale">1</item>
+	</style>
+
+	<!-- Lyrics at the top right of the screen -->
+	<style name="Noir_ItemTrackLyrics_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLyrics_scene_aa">
+		<item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+		<item name="android:layout_marginTop">8dp</item>
+		<item name="android:layout_marginRight">0dp</item>
+		<item name="android:layout_marginLeft">0dp</item>
+		<item name="android:layout_marginBottom">0dp</item>
+		<item name="android:layout_width">72dp</item>
+		<item name="android:layout_height">36dp</item>
+		<item name="android:drawable">@null</item>
+		<item name="android:text">@string/noir_lyrics</item>
+		<item name="com.maxmpz.audioplayer:drawableOnly">false</item>
+		<item name="android:textAppearance">@style/Noir_LyricsButton_Text</item>
+		<item name="android:textStyle">bold</item>
+		<item name="android:textColor">#fff</item>
+		<item name="android:gravity">center</item>
+		<item name="android:background">@drawable/noir_ripple_round</item>
+	</style>
+
+	<!-- Repeat / shuffle in the title row, left of menu + heart -->
+	<style name="Noir_TopSubAAButtons" parent="com.maxmpz.audioplayer:TopSubAAButtons">
+		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+		<item name="android:layout_marginTop">148dp</item>
+		<item name="android:layout_marginBottom">0dp</item>
+		<item name="android:layout_marginRight">147dp</item>
+		<item name="com.maxmpz.audioplayer:slotWidth">44dp</item>
+		<item name="com.maxmpz.audioplayer:slotPadding">0dp</item>
+		<item name="android:layout_marginLeft">-80dp</item><!-- Room for the hidden vis / timer slots -->
+	</style>
+
+	<!-- Waveform lower, between the title row and the audio info -->
+	<style name="Noir_TopWaveseekLayout" parent="com.maxmpz.audioplayer:TopWaveseekLayout">
+		<item name="com.maxmpz.audioplayer:layout_gravityTarget">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachTop">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/navbar_bounds</item>
+		<item name="android:layout_height">72dp</item>
+		<item name="android:layout_marginTop">8dp</item>
+		<item name="android:layout_marginBottom">34dp</item>
+	</style>
+
+	<!-- Audio info at the bottom of the right panel -->
+	<style name="Noir_TopMetaInfoLayout" parent="com.maxmpz.audioplayer:TopMetaInfoLayout">
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@com.maxmpz.audioplayer:id/navbar_bounds</item>
+		<item name="android:layout_marginBottom">8dp</item>
+	</style>
+
+	<!-- Lyrics page header: no extra gaps, so title / artist / meta fit the cover height -->
+	<style name="Noir_ItemTrackTitle_scene_lyrics" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_lyrics">
+		<item name="android:layout_marginTop">0dp</item>
+		<item name="android:layout_marginBottom">6dp</item>
+	</style>
+	<style name="Noir_ItemTrackLine2_scene_lyrics" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_lyrics">
+		<item name="android:layout_marginBottom">5dp</item>
+	</style>
+</resources>

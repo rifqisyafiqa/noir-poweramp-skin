@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--suppress ALL -->
+<resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+	tools:ignore="ResourceCycle, NewApi">
+
+	<!-- ===== Mini player in the navbar ===== -->
+	<style name="Noir_ItemMiniplayerAAImage" parent="com.maxmpz.audioplayer:ItemMiniplayerAAImage">
+		<item name="android:layout_marginLeft">12dp</item>
+		<item name="android:layout_marginRight">4dp</item>
+	</style>
+	<style name="Noir_ItemMiniplayerTitle" parent="com.maxmpz.audioplayer:ItemMiniplayerTitle">
+		<item name="android:layout_marginLeft">12dp</item>
+		<item name="android:layout_marginRight">72dp</item>
+	</style>
+	<style name="Noir_ItemMiniplayerLine2" parent="com.maxmpz.audioplayer:ItemMiniplayerLine2">
+		<item name="android:layout_marginLeft">12dp</item>
+		<item name="android:layout_marginRight">72dp</item>
+		<item name="android:textColor">#a6a6a6</item>
+	</style>
+	<style name="Noir_ItemMiniplayerPlayButton" parent="com.maxmpz.audioplayer:ItemMiniplayerPlayButton">
+		<item name="android:layout_marginRight">10dp</item>
+	</style>
+	<style name="Noir_NavbarSeekbar" parent="com.maxmpz.audioplayer:NavbarSeekbar">
+		<item name="android:progressDrawable">@drawable/noir_seekbar</item>
+		<item name="android:thumb">@drawable/noir_seekbar_thumb</item>
+		<item name="android:paddingLeft">6dp</item>
+		<item name="android:paddingRight">6dp</item>
+	</style>
+
+	<!-- ===== Album header ===== -->
+	<style name="Noir_ItemHeaderPlayButton" parent="com.maxmpz.audioplayer:ItemHeaderPlayButton">
+	</style>
+	<style name="Noir_ItemHeaderShuffleButton" parent="com.maxmpz.audioplayer:ItemHeaderShuffleButton">
+	</style>
+	<!-- Header scene: white Play pill with a black icon, like streaming apps -->
+	<style name="Noir_ItemHeaderPlayButton_scene_header" parent="com.maxmpz.audioplayer:ItemHeaderPlayButton_scene_header">
+		<item name="android:background">@drawable/noir_pill_white</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">#000</item>
+		<item name="com.maxmpz.audioplayer:applyViewParams">true</item>
+	</style>
+	<!-- ===== Compact track list ===== -->
+	<style name="Noir_ItemTrackAAImage_scene_small" parent="com.maxmpz.audioplayer:ItemTrackAAImage_scene_small_no_aa">
+	</style>
+	<style name="Noir_ItemTrackLine2_scene_small" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_small">
+		<item name="android:textColor">#a6a6a6</item>
+	</style>
+</resources>

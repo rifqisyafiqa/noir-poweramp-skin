@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Noir Skin for Poweramp</string>
+	<string name="skin_noir">Noir</string>
+	<string name="skin_author">Walkman NW-A105</string>
+	<string name="skin_noir_description">Pure black, bold white type, dark cards and a pill navbar</string>
+	<string name="start_with_noir">Start Poweramp with Noir</string>
+	<string name="skin_poweramp_not_installed">Poweramp v3 is not installed</string>
+	<string name="skin_cyan_accent">Cyan accent</string>
+	<string name="skin_cyan_accent_summary">Cyan seekbar and highlights</string>
+	<string name="skin_pure_black">Pure black background</string>
+	<string name="skin_pure_black_summary">Hide the blurred album art behind the player</string>
+	<string name="noir_lyrics">Lyrics</string>
+</resources>

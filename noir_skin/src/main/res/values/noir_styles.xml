@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--suppress ALL -->
+<resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+	tools:ignore="ResourceCycle, NewApi">
+
+	<!-- Noir: pure black streaming-app look, derived from Poweramp's own Black theme -->
+	<style name="NoirSkin" parent="com.maxmpz.audioplayer:style/ActivityTheme_Black">
+		<!-- Backgrounds: pure black base, dark grey cards -->
+		<item name="android:windowBackground">#000</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimary">#000</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryAlpha">#4000</item>
+		<item name="com.maxmpz.audioplayer:colorBgPrimaryStrictAlpha">#f0000000</item>
+		<item name="com.maxmpz.audioplayer:colorBgInverse">#000</item>
+		<item name="com.maxmpz.audioplayer:colorBgInverseChecked">#1a1a1a</item>
+		<item name="com.maxmpz.audioplayer:colorAABgColor">#000</item>
+		<item name="com.maxmpz.audioplayer:colorBgLight">#1a1a1a</item>
+		<item name="com.maxmpz.audioplayer:colorBgCheckedLight">#262626</item>
+		<item name="com.maxmpz.audioplayer:colorBgLessAlpha">#d0121212</item>
+		<item name="com.maxmpz.audioplayer:colorBgHelp">#1a1a1a</item>
+		<item name="com.maxmpz.audioplayer:colorBgHelpEnd">#1f1f1f</item>
+		<item name="com.maxmpz.audioplayer:colorBgPositive">#262626</item>
+		<item name="com.maxmpz.audioplayer:colorItemPlayingMark">#1f1f1f</item>
+		<item name="com.maxmpz.audioplayer:colorKnobBg">#121212</item>
+		<item name="com.maxmpz.audioplayer:colorPreampBg">#0a0a0a</item>
+		<item name="com.maxmpz.audioplayer:colorScrollPopupBg">#e01a1a1a</item>
+		<item name="com.maxmpz.audioplayer:colorAZBg">#e0000000</item>
+
+		<!-- Floating pill navbar -->
+		<item name="com.maxmpz.audioplayer:colorBgNavbar">#1a1a1a</item>
+		<item name="com.maxmpz.audioplayer:colorBgTransparentNavbar">#e61a1a1a</item>
+		<item name="com.maxmpz.audioplayer:colorNavbarIcons">@color/noir_navbar_icons</item>
+		<item name="com.maxmpz.audioplayer:colorNavbarIconsLessContrast">#8a8a8a</item>
+		<item name="com.maxmpz.audioplayer:corners_navbar">6dp</item>
+		<item name="com.maxmpz.audioplayer:navbar_marginLR">8dp</item>
+		<item name="com.maxmpz.audioplayer:navbar_marginB">8dp</item>
+		<item name="com.maxmpz.audioplayer:navbar_marginT">6dp</item>
+		<item name="com.maxmpz.audioplayer:navbar_elevation">0dp</item>
+
+		<!-- Mini player inside the navbar: roomier, precise layout -->
+		<item name="com.maxmpz.audioplayer:ItemMiniplayer_paddingLeft">6dp</item>
+		<item name="com.maxmpz.audioplayer:ItemMiniplayerAAImage">@style/Noir_ItemMiniplayerAAImage</item>
+		<item name="com.maxmpz.audioplayer:ItemMiniplayerTitle">@style/Noir_ItemMiniplayerTitle</item>
+		<item name="com.maxmpz.audioplayer:ItemMiniplayerLine2">@style/Noir_ItemMiniplayerLine2</item>
+		<item name="com.maxmpz.audioplayer:ItemMiniplayerPlayButton">@style/Noir_ItemMiniplayerPlayButton</item>
+		<item name="com.maxmpz.audioplayer:NavbarSeekbar">@style/Noir_NavbarSeekbar</item>
+		<item name="com.maxmpz.audioplayer:NavbarSeekbar_marginLR">14dp</item>
+		<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">0dp</item>
+
+		<!-- Waveform and progress follow the background: translucent white -->
+		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#fff</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarThumb">#fff</item>
+		<item name="com.maxmpz.audioplayer:colorWaveseekTint">#e6ffffff</item>
+
+		<!-- Album header: no chips, dimmed backdrop cover, pill buttons -->
+		<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_header_lineBackground">#0000</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_header_lineBackground">#0000</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackMeta_scene_header_w_meta_background">#0000</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_header_drawableTintColor">#73000000</item>
+		<item name="com.maxmpz.audioplayer:ListHeaderButton_scene_header_background">@drawable/noir_pill_dark</item>
+		<item name="com.maxmpz.audioplayer:ItemHeaderPlayButton">@style/Noir_ItemHeaderPlayButton</item>
+		<item name="com.maxmpz.audioplayer:ItemHeaderShuffleButton">@style/Noir_ItemHeaderShuffleButton</item>
+		<item name="com.maxmpz.audioplayer:ItemHeaderPlayButton_scene_header">@style/Noir_ItemHeaderPlayButton_scene_header</item>
+
+		<!-- Compact track list (pinch in): number + title + grey artist, no thumbnail -->
+		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_small">@style/Noir_ItemTrackAAImage_scene_small</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_small">@style/Noir_ItemTrackLine2_scene_small</item>
+
+		<!-- Text: white primary, grey secondary -->
+		<item name="android:textColorPrimary">#fff</item>
+		<item name="android:textColorSecondary">#a6a6a6</item>
+		<item name="com.maxmpz.audioplayer:colorLessContrast">#a6a6a6</item>
+		<item name="com.maxmpz.audioplayer:colorOnAABgLessContrast">#d9d9d9</item>
+		<item name="com.maxmpz.audioplayer:colorTrackMeta">#8a8a8a</item>
+		<item name="com.maxmpz.audioplayer:colorTrackNum">#8a8a8a</item>
+		<item name="com.maxmpz.audioplayer:colorTextDisabled">#4d4d4d</item>
+
+		<!-- Lines and strokes kept subtle -->
+		<item name="com.maxmpz.audioplayer:colorStroke">#333</item>
+		<item name="com.maxmpz.audioplayer:colorSeparator">#262626</item>
+		<item name="com.maxmpz.audioplayer:colorSeparatorLight">#1a1a1a</item>
+		<item name="com.maxmpz.audioplayer:colorControlHighlight">#26ffffff</item>
+		<item name="com.maxmpz.audioplayer:colorFastScroller">#4d4d4d</item>
+
+		<!-- Soft rounded corners like streaming-app cards -->
+		<item name="com.maxmpz.audioplayer:corners_popup">12dp</item>
+		<item name="com.maxmpz.audioplayer:corners_medium">8dp</item>
+		<item name="com.maxmpz.audioplayer:corners_medium_plus">10dp</item>
+		<item name="com.maxmpz.audioplayer:corners_large">12dp</item>
+		<item name="com.maxmpz.audioplayer:corners_searchbar">22dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks_zoomed">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums_zoomed">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums_grid">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks_grid_zoomed">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums_grid_zoomed">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks_small">0dp</item>
+		<!-- Square main cover -->
+		<item name="com.maxmpz.audioplayer:corners_aa_scene_aa">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_miniplayer_aa">0dp</item>
+
+		<!-- Status bar lets the album colour show through -->
+		<item name="android:statusBarColor">@android:color/transparent</item>
+		<item name="com.maxmpz.audioplayer:statusBarBg">#0000</item>
+
+		<!-- Background: one solid colour taken from the album cover -->
+		<item name="com.maxmpz.audioplayer:TopMilk">@style/Noir_TopMilk</item>
+
+		<!-- Room below the cover for title / artist / like -->
+		<item name="com.maxmpz.audioplayer:TopListWidget">@style/Noir_TopListWidget</item>
+		<item name="com.maxmpz.audioplayer:TopAABounds">@style/Noir_TopAABounds</item>
+
+		<!-- Title and artist below the cover, no chips -->
+		<item name="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">@style/Noir_ItemTrackAAImage_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">@style/Noir_ItemTrackTitle_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">@style/Noir_ItemTrackLine2_scene_aa</item>
+
+		<!-- Heart at the bottom right under the cover, no dislike -->
+		<item name="com.maxmpz.audioplayer:ItemLikeUnlikeLayout_scene_aa">@style/Noir_ItemLikeUnlikeLayout_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemLike_scene_aa">@style/Noir_ItemLike_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemUnlike_scene_aa">@style/Noir_ItemUnlike_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemRatingBar_scene_aa">@style/Noir_ItemRatingBar_scene_aa</item>
+
+		<!-- Menu button sits on the cover's bottom right corner -->
+		<item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">@style/Noir_ItemTrackMenu_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa_vis">@style/Noir_ItemTrackMenu_scene_aa</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa_playing">@style/Noir_ItemTrackMenu_scene_aa</item>
+
+		<!-- Lyrics: white "Lyrics" pill at the top right -->
+		<item name="com.maxmpz.audioplayer:ItemTrackLyrics">@style/Noir_ItemTrackLyrics</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackLyrics_scene_aa">@style/Noir_ItemTrackLyrics_scene_aa</item>
+		<!-- Lyrics page header text (tightened in landscape to match the cover height) -->
+		<item name="com.maxmpz.audioplayer:ItemTrackTitle_scene_lyrics">@style/Noir_ItemTrackTitle_scene_lyrics</item>
+		<item name="com.maxmpz.audioplayer:ItemTrackLine2_scene_lyrics">@style/Noir_ItemTrackLine2_scene_lyrics</item>
+
+		<!-- No visualization / sleep timer buttons under the cover -->
+		<item name="com.maxmpz.audioplayer:TopEditableButtonLayout">@style/Noir_HiddenSubAAButton</item>
+		<item name="com.maxmpz.audioplayer:TopEditableSleepTimerButtonLayout">@style/Noir_HiddenSleepTimerButton</item>
+		<item name="com.maxmpz.audioplayer:TopVisButtonLayout">@style/Noir_HiddenVisButton</item>
+		<item name="com.maxmpz.audioplayer:TopSleepTimerButtonLayout">@style/Noir_HiddenSleepTimerButtonOld</item>
+
+		<!-- Lyrics text: big, bold, left aligned; upcoming lines fade -->
+		<item name="com.maxmpz.audioplayer:lyricsPrevAlpha">0.3</item>
+		<item name="com.maxmpz.audioplayer:lyricsNextAlpha">0.35</item>
+		<item name="com.maxmpz.audioplayer:ItemLyricsTitle_Text">@style/Noir_ItemLyricsTitle_Text</item>
+		<item name="com.maxmpz.audioplayer:ItemLyricsTitle">@style/Noir_ItemLyricsTitle</item>
+		<item name="com.maxmpz.audioplayer:ItemLyricsTitle_active">@style/Noir_ItemLyricsTitle_active</item>
+		<item name="com.maxmpz.audioplayer:ItemLyricsTitle_scene_small">@style/Noir_ItemLyricsTitle_scene_small</item>
+		<item name="com.maxmpz.audioplayer:ItemLyricsTitle_scene_small_active">@style/Noir_ItemLyricsTitle_scene_small_active</item>
+		<item name="com.maxmpz.audioplayer:ItemLyricsTitle_scene_zoomed">@style/Noir_ItemLyricsTitle_scene_zoomed</item>
+		<item name="com.maxmpz.audioplayer:ItemLyricsTitle_scene_zoomed_active">@style/Noir_ItemLyricsTitle_scene_zoomed_active</item>
+
+		<!-- Heart instead of thumbs up, everywhere -->
+		<item name="com.maxmpz.audioplayer:ItemLike">@style/Noir_ItemLike</item>
+
+		<!-- Repeat / shuffle sit in the title row, left of the menu and heart -->
+		<item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/Noir_TopSubAAButtons</item>
+		<item name="com.maxmpz.audioplayer:TopEditableDynamicButtonLayout">@style/Noir_TopEditableDynamicButtonLayout</item>
+
+		<!-- Square cover on the lyrics / menu header too -->
+		<item name="com.maxmpz.audioplayer:corners_aa_tracks_menu">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_albums_menu">0dp</item>
+		<item name="com.maxmpz.audioplayer:corners_aa_other_menu">0dp</item>
+
+		<!-- Lyrics lines closer to the screen edges -->
+		<item name="com.maxmpz.audioplayer:ItemLyrics">@style/Noir_ItemLyrics</item>
+
+		<!-- Elapsed / pause / duration -->
+		<item name="com.maxmpz.audioplayer:TopTrackElapsedDuration_Text">@style/Noir_TopTrackElapsedDuration_Text</item>
+		<item name="com.maxmpz.audioplayer:TopTrackElapsed">@style/Noir_TopTrackElapsed</item>
+		<item name="com.maxmpz.audioplayer:TopTrackElapsed_scene_playing">@style/Noir_TopTrackElapsed_scene_playing</item>
+		<item name="com.maxmpz.audioplayer:TopTrackDuration">@style/Noir_TopTrackDuration</item>
+		<item name="com.maxmpz.audioplayer:TopTrackDuration_scene_playing">@style/Noir_TopTrackDuration_scene_playing</item>
+		<item name="com.maxmpz.audioplayer:TopPause">@style/Noir_TopPause</item>
+		<item name="com.maxmpz.audioplayer:TopPause_scene_playing">@style/Noir_TopPause_scene_playing</item>
+
+		<!-- Waveform fades out at both sides -->
+		<item name="com.maxmpz.audioplayer:TopWaveseek">@style/Noir_TopWaveseek</item>
+		<item name="com.maxmpz.audioplayer:TopWaveseekLayout">@style/Noir_TopWaveseekLayout</item>
+		<item name="com.maxmpz.audioplayer:TopMetaInfoLayout">@style/Noir_TopMetaInfoLayout</item>
+
+		<!-- Taller mini player so the title has room above it -->
+		<item name="com.maxmpz.audioplayer:NavbarList">@style/Noir_NavbarList</item>
+	</style>
+
+	<style name="Noir_TopEditableDynamicButtonLayout" parent="com.maxmpz.audioplayer:TopEditableDynamicButtonLayout">
+		<item name="android:background">@drawable/noir_ripple_round</item>
+	</style>
+
+	<style name="Noir_ItemLyrics" parent="com.maxmpz.audioplayer:ItemLyrics">
+		<item name="android:paddingLeft">6dp</item>
+		<item name="android:paddingRight">6dp</item>
+	</style>
+
+	<style name="Noir_TopTrackElapsedDuration_Text" parent="com.maxmpz.audioplayer:TopTrackElapsedDuration_Text">
+		<item name="android:textSize">14sp</item>
+		<item name="android:textStyle">bold</item>
+		<item name="android:fontFamily">sans-serif-medium</item>
+	</style>
+	<style name="Noir_TopTrackElapsed" parent="com.maxmpz.audioplayer:TopTrackElapsed">
+		<item name="android:background">@drawable/noir_pill_time</item>
+		<item name="android:textColor">#fff</item>
+		<item name="android:layout_height">30dp</item>
+		<item name="android:paddingLeft">12dp</item>
+		<item name="android:paddingRight">12dp</item>
+	</style>
+	<style name="Noir_TopTrackElapsed_scene_playing" parent="com.maxmpz.audioplayer:TopTrackElapsed_scene_playing">
+		<item name="android:layout_height">30dp</item>
+		<item name="android:layout_marginRight">8dp</item>
+	</style>
+	<style name="Noir_TopTrackDuration" parent="com.maxmpz.audioplayer:TopTrackDuration">
+		<item name="android:background">@drawable/noir_pill_time</item>
+		<item name="android:textColor">#fff</item>
+		<item name="android:layout_height">30dp</item>
+		<item name="android:paddingLeft">12dp</item>
+		<item name="android:paddingRight">12dp</item>
+	</style>
+	<style name="Noir_TopTrackDuration_scene_playing" parent="com.maxmpz.audioplayer:TopTrackDuration_scene_playing">
+		<item name="android:layout_height">30dp</item>
+		<item name="android:layout_marginLeft">8dp</item>
+	</style>
+	<style name="Noir_TopPause" parent="com.maxmpz.audioplayer:TopPause">
+		<item name="android:background">@drawable/noir_pill_white</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">#000</item>
+	</style>
+	<style name="Noir_TopPause_scene_playing" parent="com.maxmpz.audioplayer:TopPause_scene_playing">
+		<item name="android:layout_width">56dp</item>
+		<item name="android:layout_height">30dp</item>
+	</style>
+
+	<!-- Unchanged in portrait; moved in landscape (values-land) -->
+	<style name="Noir_TopMetaInfoLayout" parent="com.maxmpz.audioplayer:TopMetaInfoLayout">
+	</style>
+
+	<style name="Noir_TopWaveseekLayout" parent="com.maxmpz.audioplayer:TopWaveseekLayout">
+		<!-- Start below the title row, not below the (moved) sub-cover buttons -->
+		<item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
+		<item name="android:layout_marginTop">4dp</item>
+	</style>
+
+	<style name="Noir_TopWaveseek" parent="com.maxmpz.audioplayer:TopWaveseek">
+		<item name="android:requiresFadingEdge">horizontal</item>
+		<item name="android:fadingEdgeLength">72dp</item>
+	</style>
+
+	<style name="Noir_NavbarList" parent="com.maxmpz.audioplayer:NavbarList">
+		<item name="android:layout_height">50dp</item>
+	</style>
+
+	<style name="Noir_ItemLike" parent="com.maxmpz.audioplayer:ItemLike">
+		<item name="android:drawable">@drawable/noir_heart_selector</item>
+	</style>
+
+	<style name="Noir_TopSubAAButtons" parent="com.maxmpz.audioplayer:TopSubAAButtons">
+		<item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+		<item name="android:layout_marginTop">-60dp</item><!-- Pulled up into the title row -->
+		<item name="android:layout_marginBottom">0dp</item>
+		<item name="android:layout_marginRight">88dp</item><!-- Leave room for menu + heart -->
+		<item name="com.maxmpz.audioplayer:slotWidth">44dp</item>
+		<item name="com.maxmpz.audioplayer:slotPadding">0dp</item>
+	</style>
+
+	<!-- ===== Now playing layout ===== -->
+
+	<style name="Noir_TopMilk" parent="@com.maxmpz.audioplayer:style/TopMilk">
+		<!-- Android Palette colour from the cover, like streaming apps do -->
+		<item name="com.maxmpz.audioplayer:aaSolidColorTarget">muted</item>
+		<item name="com.maxmpz.audioplayer:aaBlurIntensityMult">0.85</item>
+	</style>
+
+	<style name="Noir_TopListWidget" parent="com.maxmpz.audioplayer:TopListWidget">
+		<item name="com.maxmpz.audioplayer:listSubstyle">@style/Noir_ListSubstyle</item>
+		<item name="android:layout_marginTop">16dp</item><!-- Cover position: 16dp + 32dp aaPaddingTop (room for Lyrics) -->
+	</style>
+	<style name="Noir_ListSubstyle" parent="com.maxmpz.audioplayer:ListSubstyle2">
+		<item name="com.maxmpz.audioplayer:aaPaddingBottom">40dp</item><!-- Sync with Noir_TopAABounds -->
+		<item name="com.maxmpz.audioplayer:aaPaddingTop">32dp</item>
+		<item name="com.maxmpz.audioplayer:aaMinSize">50dp</item>
+		<item name="com.maxmpz.audioplayer:aaMarginBottom">126dp</item>
+		<item name="com.maxmpz.audioplayer:aaMarginLeft">0dp</item>
+		<item name="com.maxmpz.audioplayer:aaMarginRight">0dp</item>
+		<item name="com.maxmpz.audioplayer:aaPaddingLeft">0dp</item>
+		<item name="com.maxmpz.audioplayer:aaPaddingRight">0dp</item>
+	</style>
+	<style name="Noir_TopAABounds" parent="com.maxmpz.audioplayer:TopAABounds2">
+		<item name="com.maxmpz.audioplayer:aaPaddingBottom">40dp</item><!-- Sync with Noir_ListSubstyle -->
+		<item name="com.maxmpz.audioplayer:aaPaddingTop">32dp</item>
+		<item name="com.maxmpz.audioplayer:aaMinSize">50dp</item>
+		<item name="com.maxmpz.audioplayer:aaMarginBottom">126dp</item>
+		<item name="com.maxmpz.audioplayer:aaMarginLeft">0dp</item>
+		<item name="com.maxmpz.audioplayer:aaMarginRight">0dp</item>
+		<item name="com.maxmpz.audioplayer:aaPaddingLeft">0dp</item>
+		<item name="com.maxmpz.audioplayer:aaPaddingRight">0dp</item>
+		<item name="android:layout_marginBottom">64dp</item>
+		<item name="android:layout_marginTop">16dp</item>
+	</style>
+
+	<!-- Cover starts below the Lyrics strip -->
+	<style name="Noir_ItemTrackAAImage_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackAAImage_scene_aa">
+		<item name="android:layout_marginTop">40dp</item><!-- Below the Lyrics strip -->
+	</style>
+
+	<style name="Noir_ItemTrackTitle_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_aa">
+		<item name="com.maxmpz.audioplayer:scale">0.85</item>
+		<item name="com.maxmpz.audioplayer:layout_compensateScale">0.85</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">@com.maxmpz.audioplayer:id/like</item>
+		<item name="android:layout_marginLeft">4dp</item>
+		<item name="android:layout_marginRight">132dp</item>
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+	</style>
+	<style name="Noir_ItemTrackLine2_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_aa">
+		<item name="com.maxmpz.audioplayer:scale">0.8</item>
+		<item name="com.maxmpz.audioplayer:layout_compensateScale">0.8</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">@com.maxmpz.audioplayer:id/like</item>
+		<item name="android:layout_marginLeft">4dp</item>
+		<item name="android:layout_marginRight">132dp</item>
+		<item name="android:layout_marginBottom">-8dp</item>
+		<item name="com.maxmpz.audioplayer:lineBackground">#0000</item>
+	</style>
+
+	<style name="Noir_ItemLikeUnlikeLayout_scene_aa" parent="com.maxmpz.audioplayer:ItemLikeUnlikeLayout_scene_aa">
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+		<item name="android:layout_marginLeft">0dp</item>
+		<item name="android:layout_marginRight">0dp</item>
+		<item name="android:layout_marginBottom">0dp</item>
+	</style>
+	<style name="Noir_ItemLike_scene_aa" parent="com.maxmpz.audioplayer:ItemLike_scene_aa">
+		<item name="android:background">#0000</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">#fff</item>
+	</style>
+	<style name="Noir_ItemUnlike_scene_aa" parent="com.maxmpz.audioplayer:ItemUnlike_scene_aa">
+		<item name="android:visibility">gone</item>
+	</style>
+	<style name="Noir_ItemRatingBar_scene_aa" parent="com.maxmpz.audioplayer:ItemRatingBar_scene_aa">
+		<item name="android:visibility">gone</item>
+	</style>
+
+	<style name="Noir_ItemTrackMenu_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackMenu_scene_aa">
+		<!-- Left of the heart, same line, same plain white look -->
+		<item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">parent</item>
+		<item name="android:layout_marginBottom">0dp</item>
+		<item name="android:layout_marginRight">50dp</item>
+		<item name="android:background">@drawable/noir_ripple_round</item>
+		<item name="com.maxmpz.audioplayer:drawableTint">#fff</item>
+		<item name="com.maxmpz.audioplayer:scale">1</item>
+		<item name="com.maxmpz.audioplayer:layout_compensateScale">1</item>
+	</style>
+
+	<style name="Noir_ItemTrackLyrics" parent="com.maxmpz.audioplayer:ItemTrackLyrics">
+		<item name="android:drawable">@null</item>
+		<item name="android:text">@string/noir_lyrics</item>
+		<item name="com.maxmpz.audioplayer:drawableOnly">false</item>
+		<item name="android:textAppearance">@style/Noir_LyricsButton_Text</item>
+		<item name="android:textStyle">bold</item>
+		<item name="android:textColor">#fff</item>
+	</style>
+	<style name="Noir_ItemTrackLyrics_scene_aa" parent="com.maxmpz.audioplayer:ItemTrackLyrics_scene_aa">
+		<item name="com.maxmpz.audioplayer:layout_attachLeft">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
+		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
+		<item name="com.maxmpz.audioplayer:layout_attachRight">parent</item>
+		<item name="android:layout_marginTop">0dp</item><!-- In the aaPaddingTop strip above the cover (inside the item, so tappable) -->
+		<item name="android:layout_width">72dp</item>
+		<item name="android:layout_height">32dp</item>
+		<item name="android:fontFamily">sans-serif</item>
+		<item name="android:textAppearance">@style/Noir_LyricsButton_Text</item>
+		<item name="android:layout_marginRight">4dp</item>
+		<item name="android:layout_marginLeft">0dp</item>
+		<item name="android:layout_marginBottom">0dp</item>
+		<item name="android:drawable">@null</item>
+		<item name="android:text">@string/noir_lyrics</item>
+		<item name="com.maxmpz.audioplayer:drawableOnly">false</item>
+		<item name="android:textColor">#fff</item>
+		<item name="android:textSize">15sp</item>
+		<item name="android:textStyle">bold</item>
+		<item name="android:shadowColor">#99000000</item>
+		<item name="android:shadowRadius">6</item>
+		<item name="android:gravity">center</item>
+		<item name="android:background">@drawable/noir_ripple_round</item>
+	</style>
+
+	<style name="Noir_LyricsButton_Text" parent="TextAppearance.AppCompat">
+		<item name="android:textSize">15sp</item>
+		<item name="android:textStyle">bold</item>
+		<item name="android:fontFamily">sans-serif</item>
+	</style>
+
+	<!-- Hidden sub-cover buttons -->
+	<style name="Noir_HiddenSubAAButton" parent="com.maxmpz.audioplayer:TopEditableButtonLayout">
+		<item name="android:visibility">gone</item>
+	</style>
+	<style name="Noir_HiddenSleepTimerButton" parent="com.maxmpz.audioplayer:TopEditableSleepTimerButtonLayout">
+		<item name="android:visibility">gone</item>
+	</style>
+	<style name="Noir_HiddenVisButton" parent="com.maxmpz.audioplayer:TopVisButtonLayout">
+		<item name="android:visibility">gone</item>
+	</style>
+	<style name="Noir_HiddenSleepTimerButtonOld" parent="com.maxmpz.audioplayer:TopSleepTimerButtonLayout">
+		<item name="android:visibility">gone</item>
+	</style>
+
+	<!-- ===== Lyrics ===== -->
+	<style name="Noir_ItemLyricsTitle_Text" parent="com.maxmpz.audioplayer:ItemLyricsTitle_Text">
+		<item name="android:textSize">24sp</item>
+		<item name="android:textStyle">bold</item>
+		<item name="android:fontFamily">sans-serif</item>
+	</style>
+	<style name="Noir_ItemLyricsTitle" parent="com.maxmpz.audioplayer:ItemLyricsTitle">
+		<item name="android:layout_gravity">left</item>
+		<item name="android:gravity">left</item>
+		<item name="android:layout_marginLeft">4dp</item>
+		<item name="android:layout_marginRight">4dp</item>
+		<item name="android:layout_marginTop">10sp</item>
+		<item name="android:layout_marginBottom">10sp</item>
+		<item name="android:textColor">#fff</item>
+		<item name="android:textStyle">bold</item>
+	</style>
+	<style name="Noir_ItemLyricsTitle_active" parent="com.maxmpz.audioplayer:ItemLyricsTitle_active">
+		<item name="android:layout_gravity">left|center_vertical</item>
+		<item name="android:layout_marginLeft">4dp</item>
+		<item name="android:layout_marginRight">4dp</item>
+		<item name="android:gravity">left</item>
+		<item name="android:layout_marginTop">10sp</item>
+		<item name="android:layout_marginBottom">10sp</item>
+		<item name="android:textColor">#fff</item>
+		<item name="com.maxmpz.audioplayer:scale">1</item>
+		<item name="com.maxmpz.audioplayer:layout_compensateScale">1</item>
+	</style>
+	<style name="Noir_ItemLyricsTitle_scene_small" parent="com.maxmpz.audioplayer:ItemLyricsTitle_scene_small">
+		<item name="android:layout_gravity">left</item>
+		<item name="android:gravity">left</item>
+		<item name="android:layout_marginLeft">4dp</item>
+		<item name="android:layout_marginRight">4dp</item>
+		<item name="android:textColor">#fff</item>
+	</style>
+	<style name="Noir_ItemLyricsTitle_scene_small_active" parent="com.maxmpz.audioplayer:ItemLyricsTitle_scene_small_active">
+		<item name="android:layout_gravity">left|center_vertical</item>
+		<item name="android:layout_marginLeft">4dp</item>
+		<item name="android:layout_marginRight">4dp</item>
+		<item name="android:gravity">left</item>
+		<item name="android:textColor">#fff</item>
+		<item name="com.maxmpz.audioplayer:scale">.65</item>
+		<item name="com.maxmpz.audioplayer:layout_compensateScale">.65</item>
+	</style>
+	<style name="Noir_ItemLyricsTitle_scene_zoomed" parent="com.maxmpz.audioplayer:ItemLyricsTitle_scene_zoomed">
+		<item name="android:layout_gravity">left</item>
+		<item name="android:gravity">left</item>
+		<item name="android:layout_marginLeft">4dp</item>
+		<item name="android:layout_marginRight">4dp</item>
+		<item name="android:textColor">#fff</item>
+	</style>
+	<style name="Noir_ItemLyricsTitle_scene_zoomed_active" parent="com.maxmpz.audioplayer:ItemLyricsTitle_scene_zoomed_active">
+		<item name="android:layout_gravity">left|center_vertical</item>
+		<item name="android:layout_marginLeft">4dp</item>
+		<item name="android:layout_marginRight">4dp</item>
+		<item name="android:gravity">left</item>
+		<item name="android:textColor">#fff</item>
+	</style>
+
+	<!-- Option: cyan accent on the seekbar, waveform and controls -->
+	<style name="NoirSkin_cyanAccent">
+		<item name="com.maxmpz.audioplayer:colorAccent">#33ffee</item>
+		<item name="com.maxmpz.audioplayer:colorControlActivated">#33ffee</item>
+		<item name="com.maxmpz.audioplayer:colorSeekbarProgress">#33ffee</item>
+		<item name="com.maxmpz.audioplayer:colorWaveseekTint">#33ffee</item>
+		<item name="com.maxmpz.audioplayer:colorFrs">#33ffee</item>
+	</style>
+
+	<!-- Lyrics page header: defaults in portrait, overridden in values-land -->
+	<style name="Noir_ItemTrackTitle_scene_lyrics" parent="com.maxmpz.audioplayer:ItemTrackTitle_scene_lyrics">
+	</style>
+	<style name="Noir_ItemTrackLine2_scene_lyrics" parent="com.maxmpz.audioplayer:ItemTrackLine2_scene_lyrics">
+	</style>
+</resources>

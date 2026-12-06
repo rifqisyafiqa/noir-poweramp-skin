@@ -1,0 +1,64 @@
+# Noir — Poweramp skin
+
+A dark, streaming-app style skin for **Poweramp v3** (tested on build 1031), tuned for the
+Sony Walkman **NW-A105** (720×1280, Android 9). It has its own portrait and landscape layouts.
+
+| Player | Lyrics | Albums |
+|---|---|---|
+| ![Player](screenshots/07-player.png) | ![Lyrics](screenshots/08-lyrics.png) | ![Albums](screenshots/02-albums.png) |
+
+![Landscape player](screenshots/09-landscape-player.png)
+![Landscape lyrics](screenshots/10-landscape-lyrics.png)
+
+*Lyrics text in the screenshots is blurred on purpose.*
+
+## Features
+
+**Player (portrait)**
+- Large square cover. A plain bold "Lyrics" button sits between the top of the screen and the cover.
+- Title and artist sit right under the cover. Repeat, shuffle, ⋮ and heart are round icon buttons on the same row.
+- Translucent pills show elapsed and total time. The pause button is a white pill.
+- The visualization and sleep-timer buttons under the cover are hidden.
+
+**Player (landscape)**
+- Cover on the left.
+- On the right, top to bottom: Lyrics, then a larger centered title and artist, then the buttons. Below them come the waveform with the time pills, and the audio info at the bottom.
+
+**Lyrics**
+- Bold, left-aligned lines that run close to the screen edges.
+- Past and upcoming lines fade.
+- Square cover in the header. In landscape the header is shorter, so auto-scroll never pushes it off screen.
+
+**Everywhere**
+- Square album art in lists, grids and the mini-player.
+- Rectangular mini-player and a rounded floating navbar.
+
+## Install
+
+1. Download [`Noir-Skin-Poweramp.apk`](Noir-Skin-Poweramp.apk) and install it on the device. With adb:
+   `adb install -r Noir-Skin-Poweramp.apk`
+2. In Poweramp, open **Settings → Look and Feel → Theme** and pick **Noir**.
+
+The APK is a debug build. Poweramp shows a "not verified" note for it, but the skin still works.
+
+## Build from source
+
+`noir_skin/` is a module for the official
+[Poweramp API / skin SDK](https://github.com/maxmpz/powerampapi) project:
+
+1. Clone `powerampapi` and copy `noir_skin/` into its root.
+2. Add `include ':noir_skin'` to `settings.gradle`.
+3. Provide the Poweramp resources the SDK asks for, such as a Poweramp APK. See the SDK readme.
+4. Build it:
+   ```
+   ./gradlew :noir_skin:assembleDebug
+   ```
+
+Most of the work is in two files:
+- `noir_skin/src/main/res/values/noir_styles.xml`: the main theme and portrait layout.
+- `noir_skin/src/main/res/values-land/noir_styles_land.xml`: the landscape overrides.
+
+## License
+
+Apache License 2.0. The skin is based on the Poweramp skin SDK sample. See `noir_skin/license.txt`.
+Poweramp is a product of Max MP. This skin is unofficial.

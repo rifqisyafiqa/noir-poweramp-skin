@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skins targetBuild="1003">
+	<skin
+		name="@string/skin_noir"
+		author="@string/skin_author"
+		description="@string/skin_noir_description"
+		style="@style/NoirSkin"
+		allowNewPadding="true"
+	>
+		<option
+			key="noir_cyan_accent"
+			name="@string/skin_cyan_accent"
+			summary="@string/skin_cyan_accent_summary"
+			overlapStyle="@style/NoirSkin_cyanAccent"
+			checkedByDefault="false"
+		/>
+	</skin>
+</skins>

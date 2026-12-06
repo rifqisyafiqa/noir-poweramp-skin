@@ -31,7 +31,7 @@ Sony Walkman **NW-A105** (720×1280, Android 9). It has its own portrait and lan
 
 **Everywhere**
 - Square album art in lists, grids and the mini-player.
-- Rectangular mini-player and a rounded floating navbar. The search tab icon is hidden (its slot stays, as Poweramp fixes the navbar layout); search is still in each library list.
+- Rectangular mini-player and a rounded floating navbar.
 
 ## Install
 

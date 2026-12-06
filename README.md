@@ -44,7 +44,7 @@ Sony Walkman **NW-A105** (720×1280, Android 9). It has its own portrait and lan
 - Square album art in lists, grids and the mini-player.
 - Rectangular mini-player and a rounded floating navbar.
 - No floating shuffle / play / ⋮ buttons pop up at the bottom when a list header scrolls away.
-- No visible scrollbar on the right of lists. It can still be dragged, and the A-Z letters stay on a transparent strip.
+- No visible scrollbar or A-Z letters on the right of lists. Dragging along the right edge still jumps through the list.
 
 ## Install
 

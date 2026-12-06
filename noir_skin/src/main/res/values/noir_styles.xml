@@ -308,10 +308,20 @@
 		<item name="android:layout_height">30dp</item>
 		<item name="android:layout_marginLeft">8dp</item>
 	</style>
+	<style name="Noir_TopListScrollerView_Text" parent="com.maxmpz.audioplayer:TopListScrollerView_Text">
+		<item name="android:textColor">#00000000</item>
+		<item name="android:textColorHint">#00000000</item>
+	</style>
 	<style name="Noir_TopListScrollerView" parent="com.maxmpz.audioplayer:TopListScrollerView">
 		<item name="android:thumb">@drawable/noir_scroller_invisible</item>
 		<item name="android:track">@drawable/noir_scroller_invisible</item>
 		<item name="com.maxmpz.audioplayer:azBackground">@drawable/noir_scroller_invisible</item>
+		<item name="android:textAppearance">@style/Noir_TopListScrollerView_Text</item>
+		<item name="android:textColor">#00000000</item>
+		<item name="com.maxmpz.audioplayer:azTextScale">0.01</item>
+		<item name="com.maxmpz.audioplayer:azTouchedBackground">@drawable/noir_scroller_invisible</item>
+		<item name="com.maxmpz.audioplayer:azScrollUp">@drawable/noir_scroller_invisible</item>
+		<item name="com.maxmpz.audioplayer:azSeparatorLineColor">#00000000</item>
 	</style>
 
 	<style name="Noir_TopPause" parent="com.maxmpz.audioplayer:TopPause">

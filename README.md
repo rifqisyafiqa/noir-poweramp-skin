@@ -27,7 +27,7 @@ Sony Walkman **NW-A105** (720×1280, Android 9). It has its own portrait and lan
 **Lyrics**
 - Bold, left-aligned lines that run close to the screen edges.
 - Past and upcoming lines fade.
-- Square cover in the header. In landscape the header is shorter, so auto-scroll never pushes it off screen.
+- Square cover in the header, with no ⋮ menu button. In landscape the header is shorter, so auto-scroll never pushes it off screen.
 
 **Everywhere**
 - Square album art in lists, grids and the mini-player.

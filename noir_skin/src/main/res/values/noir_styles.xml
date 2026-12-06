@@ -136,6 +136,18 @@
 		<!-- No ⋮ menu button in the lyrics page header -->
 		<item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_lyrics">@style/Noir_ItemTrackMenu_scene_lyrics</item>
 
+		<!-- No floating button row at the bottom when a list header scrolls away (lyrics, search, lists) -->
+		<item name="com.maxmpz.audioplayer:ItemTrackMenu_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemTextMenu_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemHeaderShuffleButton_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemTextHeaderShuffleButton_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemHeaderPlayButton_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemTextHeaderPlayButton_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemHeaderSearchButton_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemTextHeaderSearchButton_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemHeaderSelectButton_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+		<item name="com.maxmpz.audioplayer:ItemTextHeaderSelectButton_scene_bottom_toolbar">@style/Noir_HiddenBottomToolbarButton</item>
+
 		<!-- No visualization / sleep timer buttons under the cover -->
 		<item name="com.maxmpz.audioplayer:TopEditableButtonLayout">@style/Noir_HiddenSubAAButton</item>
 		<item name="com.maxmpz.audioplayer:TopEditableSleepTimerButtonLayout">@style/Noir_HiddenSleepTimerButton</item>
@@ -156,7 +168,7 @@
 		<!-- Heart instead of thumbs up, everywhere -->
 		<item name="com.maxmpz.audioplayer:ItemLike">@style/Noir_ItemLike</item>
 
-		<!-- Repeat / shuffle sit in the title row, left of the menu and heart -->
+		<!-- Repeat / shuffle: small and grey in the top left corner, level with Lyrics -->
 		<item name="com.maxmpz.audioplayer:TopSubAAButtons">@style/Noir_TopSubAAButtons</item>
 		<item name="com.maxmpz.audioplayer:TopEditableDynamicButtonLayout">@style/Noir_TopEditableDynamicButtonLayout</item>
 
@@ -187,7 +199,26 @@
 	</style>
 
 	<style name="Noir_TopEditableDynamicButtonLayout" parent="com.maxmpz.audioplayer:TopEditableDynamicButtonLayout">
-		<item name="android:background">@drawable/noir_ripple_round</item>
+		<item name="android:background">@drawable/noir_subaa_button_bg</item>
+		<item name="com.maxmpz.audioplayer:buttonStyle">@style/Noir_DynamicPopupButton</item>
+	</style>
+
+	<!-- Repeat / shuffle icons: heart-sized; their own colours still show on / off -->
+	<style name="Noir_DynamicPopupButton" parent="com.maxmpz.audioplayer:DynamicPopupButtonNoTint">
+		<item name="com.maxmpz.audioplayer:dynamicIconStyle">@style/Noir_DynamicPopupButtonIcon</item>
+	</style>
+	<style name="Noir_DynamicPopupButtonIcon" parent="com.maxmpz.audioplayer:DynamicPopupButtonIconNoTint">
+		<item name="com.maxmpz.audioplayer:drawableWidth">24dp</item>
+		<item name="com.maxmpz.audioplayer:drawableHeight">24dp</item>
+	</style>
+
+	<!-- Header buttons that would otherwise float above the navbar once the header scrolls away -->
+	<style name="Noir_HiddenBottomToolbarButton">
+		<item name="android:visibility">gone</item>
+		<item name="android:alpha">0</item>
+		<item name="android:clickable">false</item>
+		<item name="android:layout_width">0dp</item>
+		<item name="android:layout_height">0dp</item>
 	</style>
 
 	<style name="Noir_ItemLyrics" parent="com.maxmpz.audioplayer:ItemLyrics">
@@ -255,11 +286,12 @@
 	</style>
 
 	<style name="Noir_TopSubAAButtons" parent="com.maxmpz.audioplayer:TopSubAAButtons">
-		<item name="com.maxmpz.audioplayer:layout_attachTop">@com.maxmpz.audioplayer:id/aa_bounds</item>
+		<item name="com.maxmpz.audioplayer:layout_attachTop">parent</item>
 		<item name="com.maxmpz.audioplayer:layout_attachBottom">@null</item>
-		<item name="android:layout_marginTop">-60dp</item><!-- Pulled up into the title row -->
+		<item name="android:layout_marginTop">19dp</item><!-- Top left corner, level with Lyrics -->
 		<item name="android:layout_marginBottom">0dp</item>
-		<item name="android:layout_marginRight">88dp</item><!-- Leave room for menu + heart -->
+		<item name="android:layout_marginRight">237dp</item><!-- Pushed to the left edge -->
+		<item name="android:layout_marginLeft">-143dp</item><!-- Room for the hidden vis / timer slots -->
 		<item name="com.maxmpz.audioplayer:slotWidth">44dp</item>
 		<item name="com.maxmpz.audioplayer:slotPadding">0dp</item>
 	</style>

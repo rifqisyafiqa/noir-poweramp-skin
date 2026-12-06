@@ -16,13 +16,14 @@ Sony Walkman **NW-A105** (720×1280, Android 9). It has its own portrait and lan
 
 **Player (portrait)**
 - Large square cover. A plain bold "Lyrics" button sits between the top of the screen and the cover.
-- Title and artist sit right under the cover. Repeat, shuffle, ⋮ and heart are round icon buttons on the same row.
+- Small grey repeat and shuffle buttons sit in the top left corner, level with Lyrics. Long-press either one for its mode menu.
+- Title and artist sit right under the cover, with ⋮ and heart on the same row. They slide along when you swipe to another song.
 - Translucent pills show elapsed and total time. The pause button is a white pill.
 - The visualization and sleep-timer buttons under the cover are hidden.
 
 **Player (landscape)**
 - Cover on the left.
-- On the right, top to bottom: Lyrics, then a larger centered title and artist, then the buttons. Below them come the waveform with the time pills, and the audio info at the bottom.
+- On the right, top to bottom: repeat and shuffle on the left and Lyrics on the right, then a larger centered title and artist, then ⋮ and heart. Below them come the waveform with the time pills, and the audio info at the bottom.
 
 **Lyrics**
 - Bold, left-aligned lines that run close to the screen edges.
@@ -32,6 +33,7 @@ Sony Walkman **NW-A105** (720×1280, Android 9). It has its own portrait and lan
 **Everywhere**
 - Square album art in lists, grids and the mini-player.
 - Rectangular mini-player and a rounded floating navbar.
+- No floating shuffle / play / ⋮ buttons pop up at the bottom when a list header scrolls away.
 
 ## Install
 

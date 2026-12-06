@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Repeat / shuffle button: transparent round ripple at rest, dark rounded panel when its menu is open
+     (Poweramp sets level 16 = ITEM_BG_LEVEL_POPUP on the opened menu) -->
+<level-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:minLevel="16" android:maxLevel="10000">
+		<shape>
+			<corners android:radius="16dp"/>
+			<solid android:color="#1a1a1a"/>
+		</shape>
+	</item>
+	<item android:minLevel="0" android:maxLevel="15" android:drawable="@drawable/noir_ripple_round"/>
+</level-list>

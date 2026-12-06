@@ -189,6 +189,9 @@
 		<item name="com.maxmpz.audioplayer:TopPause">@style/Noir_TopPause</item>
 		<item name="com.maxmpz.audioplayer:TopPause_scene_playing">@style/Noir_TopPause_scene_playing</item>
 
+		<!-- No visible scrollbar on the right of lists (still draggable; the A-Z index stays) -->
+		<item name="com.maxmpz.audioplayer:TopListScrollerView">@style/Noir_TopListScrollerView</item>
+
 		<!-- Waveform fades out at both sides -->
 		<item name="com.maxmpz.audioplayer:TopWaveseek">@style/Noir_TopWaveseek</item>
 		<item name="com.maxmpz.audioplayer:TopWaveseekLayout">@style/Noir_TopWaveseekLayout</item>
@@ -305,13 +308,21 @@
 		<item name="android:layout_height">30dp</item>
 		<item name="android:layout_marginLeft">8dp</item>
 	</style>
+	<style name="Noir_TopListScrollerView" parent="com.maxmpz.audioplayer:TopListScrollerView">
+		<item name="android:thumb">@drawable/noir_scroller_invisible</item>
+		<item name="android:track">@drawable/noir_scroller_invisible</item>
+		<item name="com.maxmpz.audioplayer:azBackground">@drawable/noir_scroller_invisible</item>
+	</style>
+
 	<style name="Noir_TopPause" parent="com.maxmpz.audioplayer:TopPause">
-		<item name="android:background">@drawable/noir_ripple_round</item>
+		<item name="android:background">@drawable/noir_pause_bg</item>
 		<item name="com.maxmpz.audioplayer:drawableTint">#fff</item>
+		<item name="com.maxmpz.audioplayer:drawableWidth">26dp</item>
+		<item name="com.maxmpz.audioplayer:drawableHeight">26dp</item>
 	</style>
 	<style name="Noir_TopPause_scene_playing" parent="com.maxmpz.audioplayer:TopPause_scene_playing">
-		<item name="android:layout_width">56dp</item>
-		<item name="android:layout_height">30dp</item>
+		<item name="android:layout_width">44dp</item>
+		<item name="android:layout_height">44dp</item>
 	</style>
 
 	<!-- Unchanged in portrait; moved in landscape (values-land) -->

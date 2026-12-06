@@ -209,46 +209,54 @@
 		<item name="com.maxmpz.audioplayer:genres">@drawable/noir_cat_genres</item>
 		<item name="com.maxmpz.audioplayer:ItemTextAAImage">@style/Noir_ItemTextAAImage</item>
 		<item name="com.maxmpz.audioplayer:ItemTextAAImage_scene_grid">@style/Noir_ItemTextAAImage</item>
+		<item name="com.maxmpz.audioplayer:ItemTextAAImage_scene_header">@style/Noir_ItemTextAAImage_scene_header</item>
 		<item name="com.maxmpz.audioplayer:ItemTextTitle">@style/Noir_ItemTextTitle</item>
 		<item name="com.maxmpz.audioplayer:ItemTextTitle_scene_grid">@style/Noir_ItemTextTitle_scene_grid</item>
 	</style>
 
 	<style name="Noir_MilkViewEffect_List">
-		<item name="com.maxmpz.audioplayer:aaSolidColorTarget">darkMuted</item>
-		<item name="com.maxmpz.audioplayer:aaBlurIntensity">1</item>
-		<item name="com.maxmpz.audioplayer:aaBlurSaturation">1</item>
+		<item name="com.maxmpz.audioplayer:aaBlurScaleSize">8</item>
+		<item name="com.maxmpz.audioplayer:aaBlurSaturation">1.4</item>
+		<item name="com.maxmpz.audioplayer:aaBlurIntensity">0.6</item>
+		<item name="com.maxmpz.audioplayer:aaBlurDarken">0.5</item>
 		<item name="com.maxmpz.audioplayer:aaBlurPinLight">-1</item>
-		<item name="com.maxmpz.audioplayer:aaBlurDarken">1</item>
 	</style>
 
 	<!-- Library card: the category icon view is the card itself, the icon sits in its top left corner -->
+	<!-- Category page header: no icon -->
+	<style name="Noir_ItemTextAAImage_scene_header" parent="com.maxmpz.audioplayer:ItemTextAAImage_scene_header">
+		<item name="android:layout_width">0dp</item>
+		<item name="android:layout_height">0dp</item>
+		<item name="android:layout_marginLeft">0dp</item>
+		<item name="android:visibility">gone</item>
+	</style>
 	<style name="Noir_ItemTextAAImage" parent="com.maxmpz.audioplayer:ItemTextAAImage">
 		<item name="android:layout_width">match_parent</item>
 		<item name="android:layout_height">match_parent</item>
 		<item name="com.maxmpz.audioplayer:layout_attachLeft">parent</item>
 		<item name="com.maxmpz.audioplayer:layout_consumeSpace">@null</item>
-		<item name="android:layout_marginLeft">12dp</item>
-		<item name="android:layout_marginRight">12dp</item>
+		<item name="android:layout_marginLeft">8dp</item>
+		<item name="android:layout_marginRight">8dp</item>
 		<item name="android:layout_marginTop">6dp</item>
 		<item name="android:layout_marginBottom">6dp</item>
 		<item name="android:background">@drawable/noir_lib_card</item>
 		<item name="android:gravity">top|left</item>
-		<item name="android:paddingLeft">0dp</item>
-		<item name="android:paddingTop">0dp</item>
+		<item name="android:paddingLeft">20dp</item>
+		<item name="android:paddingTop">16dp</item>
 		<item name="android:visibility">visible</item>
 	</style>
 	<style name="Noir_ItemTextTitle" parent="com.maxmpz.audioplayer:ItemTextTitle">
 		<item name="android:layout_gravity">bottom</item>
 		<item name="android:layout_marginLeft">22dp</item>
 		<item name="android:layout_marginBottom">22dp</item>
-		<item name="android:textSize">30sp</item>
+		<item name="android:textSize">40sp</item>
 		<item name="android:textStyle">bold</item>
 	</style>
 	<style name="Noir_ItemTextTitle_scene_grid" parent="com.maxmpz.audioplayer:ItemTextTitle_scene_grid">
 		<item name="android:layout_gravity">bottom</item>
 		<item name="android:layout_marginLeft">22dp</item>
 		<item name="android:layout_marginBottom">22dp</item>
-		<item name="android:textSize">30sp</item>
+		<item name="android:textSize">40sp</item>
 		<item name="android:textStyle">bold</item>
 	</style>
 
